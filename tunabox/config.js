@@ -11,7 +11,7 @@ window.SNS_CONFIG = {
   },
   links: [
     { name: "Bluesky", url: "https://kspinkatama.bsky.social", image: "https://unavatar.io/bluesky/kspinkatama.bsky.social" },
-    { name: "X(mein)", url: "https://s.nekobox.jp/hnyybe", image: "" },
+    { name: "X(mein)", url: "https://s.nekobox.jp/hnyybe", image: "https://unavatar.io/x/tunacat_rk" },
     { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
     { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
     { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
