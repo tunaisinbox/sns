@@ -12,10 +12,7 @@ window.SNS_CONFIG = {
   links: [
     { name: "Bluesky", url: "https://kspinkatama.bsky.social", image: "https://unavatar.io/bluesky/kspinkatama.bsky.social" },
     { name: "X(mein)", url: "https://s.nekobox.jp/hnyybe", image: "https://unavatar.io/x/tunacat_rk" },
-    { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
-    { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
-    { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
-    { name: "X", url: "https://s.nekobox.jp/hnyybe", image: "" },
-    { name: "Zeta", url: "https://zeta-ai.io/@tunaisinbox", image: "https://unavatar.io/zeta/tunaisinbox" }
+    { name: "X(サブ)", url: "https://s.nekobox.jp/h4jv39", image: "https://unavatar.io/x/muq__u" },
+    { name: "Zeta", url: "https://zeta-ai.io/@tunaisinbox", image: "/asset/image/zetaicon.png" }
   ]
 };
