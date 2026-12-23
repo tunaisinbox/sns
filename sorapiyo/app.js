@@ -96,4 +96,16 @@
       cards.appendChild(card);
     });
   }
+    // プロフィール画像をファビコンにも使用
+  if (avatarSource) {
+    let favicon = document.querySelector('link[rel~="icon"]');
+
+    if (!favicon) {
+      favicon = document.createElement("link");
+      favicon.rel = "icon";
+      document.head.appendChild(favicon);
+    }
+
+    favicon.href = avatarSource;
+  }
 })();
