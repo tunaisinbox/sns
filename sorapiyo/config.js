@@ -1,17 +1,17 @@
 /* プロフィールとSNSリンクの編集はこのファイルだけでできます。 */
 window.SNS_CONFIG = {
   profile: {
-    name: "名前を入力",
-    username: "",
-    description: "",
+    name: "sorapiyo",
+    username: "@nousers",
+    description: "野生の一般通過変態不審者",
     // 画像ファイル、画像URL、またはBase64を指定できます
-    image: "https://unavatar.io/x/tunacat_rk",
+    image: "https://cdn.tunaisinbox.f5.si/files/image/icon/piyoico_400x400.jpg",
     // 任意のヘッダー背景画像。不要なら空欄のまま
     cover: ""
   },
   links: [
-    { name: "Bluesky", url: "https://bsky.app/", image: "" },
-    { name: "Instagram", url: "https://www.instagram.com/", image: "" },
-    { name: "X", url: "https://x.com/", image: "" }
+    { name: "zeta", url: "https://zeta-ai.io/@tenma_sora", image: "/asset/image/zetaicon.png" },
+    { name: "tiktok", url: "https://www.instagram.com/", image: "" },
+    { name: "X", url: "https://x.com/@sorapiyochan", image: "https://unavatar.io/x/sorapiyochan" }
   ]
 };
