@@ -10,8 +10,8 @@ window.SNS_CONFIG = {
     cover: ""
   },
   links: [
-    { name: "zeta", url: "https://zeta-ai.io/@tenma_sora", image: "/asset/image/zetaicon.png" },
-    { name: "tiktok", url: "https://www.instagram.com/", image: "" },
+    { name: "zeta", url: "https://zeta-ai.io/@tenma_sora", image: "asset/image/zetaicon.png" },
+    { name: "tiktok", url: "https://www.instagram.com/", image: "https://unavatar.io/tiktok/sorapiyo_zeta" },
     { name: "X", url: "https://x.com/@sorapiyochan", image: "https://unavatar.io/x/sorapiyochan" }
   ]
 };
