@@ -3,7 +3,7 @@ window.SNS_CONFIG = {
   profile: {
     name: "名前を入力",
     // Base64画像、または assets/profile.png のような画像ファイルを指定
-    image: ""
+    image: "https://unavatar.io/x/tunacat_rk"
   },
   links: [
     { name: "Bluesky", url: "https://bsky.app/", image: "" },
