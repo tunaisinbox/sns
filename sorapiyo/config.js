@@ -11,7 +11,7 @@ window.SNS_CONFIG = {
   },
   links: [
     { name: "zeta", url: "https://zeta-ai.io/@tenma_sora", image: "asset/image/zetaicon.png" },
-    { name: "tiktok", url: "https://www.instagram.com/", image: "https://unavatar.io/tiktok/sorapiyo_zeta" },
+    { name: "tiktok", url: "https://tiktok.com/@sorapiyo_zeta", image: "https://unavatar.io/tiktok/sorapiyo_zeta" },
     { name: "X", url: "https://x.com/@sorapiyochan", image: "https://unavatar.io/x/sorapiyochan" },
     { name: "X(サブ)", url: "https://x.com/@sorapiyo_sub", image: "https://unavatar.io/x/sorapiyo_sub" },
   ]
